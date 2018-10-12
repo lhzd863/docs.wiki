@@ -1,4 +1,3 @@
-**
 #查看容器
 docker ps -a
 #停止容器
@@ -44,4 +43,4 @@ docker exec -it a25110c0b43c /bin/bash
 docker run -itd --name=test --net=host -v /home/k8s:/home/k8s a346417a01be  /bin/sh
 #共享网络
 docker run -itd --name=centos7.4.0 --net=host -v /home/tmp:/home/tmp -v /home/k8s:/home/k8s a346417a01be  /bin/sh
-**
+
